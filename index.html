@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FirstCode.in - Write Your First Code Here</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+            color: #1a202c;
+        }
+        .bg-gradient-hero {
+            background: linear-gradient(to right, #6a82fb, #fc5c7d);
+        }
+        .shadow-code {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        /* For a more subtle glowing effect on the button */
+        .btn-glow:hover {
+            box-shadow: 0 0 15px rgba(252, 92, 125, 0.8), 0 0 30px rgba(252, 92, 125, 0.6);
+            transition: box-shadow 0.3s ease-in-out;
+        }
+        /* Custom styles for the interactive code section */
+        #code-editor {
+            resize: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <div class="bg-gradient-hero text-white py-20 px-6 rounded-b-3xl shadow-lg">
+        <div class="container mx-auto max-w-7xl text-center">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-4">
+                Coding is for Everyone. <br class="hidden md:inline"> Let's Start with Python.
+            </h1>
+            <p class="text-xl sm:text-2xl font-light mb-8">
+                Your background doesn't matter. Your curiosity does.
+            </p>
+            <a href="#editor-section" class="bg-white text-pink-500 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition duration-300 transform hover:scale-105 btn-glow">
+                Write Your First Code Here
+            </a>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="py-16 px-6">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-800 mb-4">
+                        From Science, Commerce, and Humanities
+                    </h2>
+                    <p class="text-lg text-gray-600 leading-relaxed mb-4">
+                        At FirstCode.in, we believe that the power of coding should be accessible to all. Whether you're a student, a professional, or just someone looking for a new challenge, our simple, beginner-friendly approach will guide you.
+                    </p>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        No prior experience is required. We start with the basics, using Python—the most beginner-friendly and powerful language for today's most exciting fields.
+                    </p>
+                </div>
+                <div class="bg-white rounded-3xl p-6 shadow-code">
+                    <img src="https://placehold.co/800x600/6a82fb/ffffff?text=Your+AI+ML+Future" alt="Graphic representing people from different fields learning to code" class="rounded-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition Section -->
+    <section class="bg-white py-16 px-6 rounded-3xl shadow-lg my-12">
+        <div class="container mx-auto max-w-7xl text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-gray-800 mb-8">
+                Your Gateway to AI & ML
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 rounded-2xl bg-gray-50 shadow-sm border border-gray-100">
+                    <div class="text-pink-500 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9.25 21H14.75L14.25 17M12 2C9.24 2 7 4.24 7 7C7 9.76 9.24 12 12 12C14.76 12 17 9.76 17 7C17 4.24 14.76 2 12 2ZM12 14C7.58 14 4 17.58 4 22H20C20 17.58 16.42 14 12 14Z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-2">Simple & Intuitive</h3>
+                    <p class="text-gray-600">Python's clear syntax makes it the perfect language for your first coding experience.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-gray-50 shadow-sm border border-gray-100">
+                    <div class="text-pink-500 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-2">Powerful Foundations</h3>
+                    <p class="text-gray-600">Python is the most popular language for AI, Data Science, and Machine Learning.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-gray-50 shadow-sm border border-gray-100">
+                    <div class="text-pink-500 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15.75c-2.793 0-5.467-.317-8.105-.995M21 13.255C19.349 14.484 16.634 15.75 12 15.75s-7.349-1.266-9.105-2.495M21 13.255V15.75m-9-6a3 3 0 11-6 0 3 3 0 016 0zM12 13.255v2.495m-9-6a3 3 0 11-6 0 3 3 0 016 0zM12 13.255a3 3 0 11-6 0 3 3 0 016 0zM12 9.75V13.255" />
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-2">Endless Possibilities</h3>
+                    <p class="text-gray-600">Start with coding basics and soon you'll be building intelligent applications and more.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Code Editor Section -->
+    <section id="editor-section" class="py-16 px-6">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-gray-800 mb-8">
+                Write Your First Code
+            </h2>
+            <div class="bg-gray-800 p-6 rounded-2xl shadow-code text-left">
+                <div class="flex items-center text-gray-400 font-mono text-sm mb-4">
+                    <span class="mr-2">&gt;</span> firstcode.in
+                </div>
+                <textarea id="code-editor" class="w-full h-48 bg-gray-900 text-green-400 p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500 transition-all duration-200" spellcheck="false" placeholder="# Type your first Python code here..."></textarea>
+                <div class="flex justify-end mt-4">
+                    <button id="run-button" class="bg-pink-500 text-white font-bold py-2 px-6 rounded-full shadow-lg hover:bg-pink-600 transition duration-300 transform hover:scale-105 btn-glow">
+                        Run Code
+                    </button>
+                </div>
+                <div id="output-box" class="bg-gray-700 text-gray-300 font-mono text-sm p-4 rounded-lg mt-4 hidden">
+                    <p>Output:</p>
+                    <pre id="output-content" class="whitespace-pre-wrap"></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 px-6 rounded-t-3xl mt-12">
+        <div class="container mx-auto max-w-7xl text-center">
+            <p>&copy; 2025 FirstCode.in. All rights reserved.</p>
+            <p class="mt-2">
+                Empowering the next generation of creators, one line of code at a time.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const runButton = document.getElementById('run-button');
+            const codeEditor = document.getElementById('code-editor');
+            const outputBox = document.getElementById('output-box');
+            const outputContent = document.getElementById('output-content');
+            
+            runButton.addEventListener('click', () => {
+                const code = codeEditor.value;
+                outputContent.textContent = 'Running your code... (This is a simulation)';
+                outputBox.classList.remove('hidden');
+
+                // A simple, simulated execution with a delay for effect
+                setTimeout(() => {
+                    const simulatedOutput = `> Your code has been executed!
+> "Hello, World!" from your first Python script.
+> Your journey begins now.`;
+                    outputContent.textContent = simulatedOutput;
+                }, 1500);
+            });
+        });
+    </script>
+</body>
+</html>
